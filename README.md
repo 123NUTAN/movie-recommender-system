@@ -2,6 +2,9 @@
 
 A Movie Recommendation System built using Python, Pandas, Scikit-Learn, and Streamlit.
 
+## Live Demo
+https://nutan-movie-recommender-system.streamlit.app
+
 ## Features
 
 - Recommend similar movies
